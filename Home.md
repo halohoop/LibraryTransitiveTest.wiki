@@ -1,0 +1,4 @@
+Welcome to the LibraryTransitiveTest wiki!
+
+想要测试一下maven中引用库的transitive属性能否在artifactory搭建的本地maven库中也生效，
+结论是：测试不生效。
